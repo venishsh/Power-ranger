@@ -1,0 +1,245 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, sans-serif;
+}
+.navbar{
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 0px 2px;
+    height: 140px;
+    width: 100%;
+    position: fixed;
+}
+li{
+    display: inline;
+    color: rgb(227, 11, 11);
+    padding: 20px;
+    font-weight: 200;
+    cursor: grab;
+}
+ul{
+    margin-left: 680px;
+    margin-top: -190px;
+    cursor: grab;
+}
+.img1{
+    margin-left: 60px;
+    margin-top: -120px;
+}
+.img2{
+    margin-left: 1300px;
+    margin-top: -107px;
+}
+.H1{
+    color: aliceblue;
+    margin-top: -150px;
+    font-size: 70px;
+    margin-left: 300px;
+}
+.imageb{
+    margin-top: 50px;
+    height: 300px;
+    width: 1520px;
+}
+.font{
+    margin-top: -190px;
+    color: antiquewhite;
+    margin-left: 10px;
+    margin-right: 1100px;
+}
+.or1{
+
+    margin-top: -100px;
+    margin-left: 420px;
+}
+.or2{
+    margin-top: -100px;
+    margin-left: 1000px;
+}
+.font2{
+    margin-top: -60px;
+    margin-left: 550px;
+    margin-right: 550px;
+}
+.font3{
+    margin-top: -60px;
+    margin-left: 1150px;
+    margin-right: 10px;
+}
+h4{
+    color: antiquewhite;
+}
+.in1{
+    margin-top: 90px;
+}
+.section{
+    background-image: url(images/in1.png);
+}
+.as1{
+    background: linear-gradient(to left,#00000000,rgba(0, 0, 0, 0.999));;
+    height: 450px;
+    margin-top: 100px;
+    width: 800px;
+}
+.as2{
+    background: linear-gradient(to right,#00000000,rgba(0, 0, 0, 0.999));;
+    height: 450px;
+    margin-top: 100px;
+    width: 1000px;
+}
+.as3{
+    background: linear-gradient(to left,#00000000,rgba(0, 0, 0, 0.999));;
+    height: 450px;
+    margin-top: 100px;
+    width: 1000px;
+}
+.as4{
+    background: linear-gradient(to right,#00000000,rgba(0, 0, 0, 0.999));;
+    height: 450px;
+    margin-top: 100px;
+    width: 1000px;
+}
+li a{
+    text-decoration: none;
+    color: red;
+}
+.as5{
+    background: linear-gradient(to left,#00000000,rgba(0, 0, 0, 0.999));;
+    height: 450px;
+    margin-top: 100px;
+    width: 1000px;
+}
+.icons{
+    margin-left: 1300px;
+    margin-top: -20px;
+}
+.ficons{
+    margin-left: 530px;
+    margin-top: 40px;
+}
+.h9{
+    color: aliceblue;
+    margin-top: 160px;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+.blue{
+    margin-top: 100px;
+    height: 300px;
+    margin-left: 20px;
+}
+.article h1{
+    margin-top: 300px;
+    margin-left: 30px;
+    font-size: 40px;
+    color: aliceblue;
+}
+.article h5{
+    margin-left: 30px;
+    font-size: 20px;
+    color: aliceblue;
+}
+.blue2{
+    margin-top: 100px;
+    height: 300px;
+    margin-left: 20px;
+}
+.article2 h1{
+    margin-top: 300px;
+    margin-left: 10px;
+    font-size: 40px;
+    color: aliceblue;
+}
+.article2 h5{
+    margin-left: 10px;
+    font-size: 20px;
+    color: aliceblue;
+}
+.blue3{
+    margin-top: 100px;
+    height: 300px;
+    margin-left: 20px;
+}
+.article3 h1{
+    margin-top: 300px;
+    margin-left: 10px;
+    font-size: 40px;
+    color: aliceblue;
+}
+.article3 h5{
+    margin-left: 10px;
+    font-size: 20px;
+    color: aliceblue;
+}
+.blue4{
+    margin-top: 100px;
+    height: 300px;
+    margin-left: 200px;
+}
+.article4 h1{
+    margin-top: 300px;
+    margin-left: 10px;
+    font-size: 40px;
+    color: aliceblue;
+}
+.article4 h5{
+    margin-left: 10px;
+    font-size: 20px;
+    color: aliceblue;
+}
+.blue5{
+    margin-top: 100px;
+    height: 300px;
+    margin-left: 10px;
+}
+.article5 h1{
+    margin-top: 300px;
+    margin-left: 10px;
+    font-size: 40px;
+    color: aliceblue;
+}
+.article5 h5{
+    margin-left: 10px;
+    font-size: 20px;
+    color: aliceblue;
+}
+section{
+    display: flex;
+}
+.foot{
+    margin-top: 120px;
+}
+.art{
+    margin-top: -600px;
+    margin-left: 70px;
+}
+.part{
+    font-size: 40px;
+    color: aliceblue;
+}
+.its{
+    font-size: 60px;
+    color: red;
+}
+.asi{
+    margin-top: -550px;
+    margin-left: 90px;
+}
+.foo{
+    margin-top: -400px;
+    margin-left: 600px;
+    color: aqua;
+}
+.ind{
+    margin-top: -170px;
+    margin-left: 450px;
+}
+a{
+    color: aliceblue;
+    padding: 20px;
+    margin-top: 100px;
+}
+.a{
+    margin-left: 500px;
+    ;
+}

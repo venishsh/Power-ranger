@@ -1,0 +1,131 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, sans-serif;
+}
+.navbar{
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 0px 2px;
+    height: 140px;
+    width: 100%;
+    position: fixed;
+}
+li{
+    display: inline;
+    color: rgb(227, 11, 11);
+    padding: 20px;
+    font-weight: 200;
+    cursor: grab;
+}
+li a{
+    text-decoration: none;
+    color: red;
+}
+ul{
+    margin-left: 680px;
+    margin-top: -190px;
+    cursor: grab;
+}
+.img1{
+    margin-left: 60px;
+    margin-top: -120px;
+}
+.img2{
+    margin-left: 1300px;
+    margin-top: -110px;
+}
+.H1{
+    color: aliceblue;
+    font-size: 40px;
+    margin-top: -2650px;
+    margin-left: 50px;
+}
+.black{
+    background-color: rgb(255, 0, 0);
+    height: 1000px;
+    width: 1000px;
+}
+.img12{
+    margin-left: 90px;
+    margin-top: 100px;
+}
+section{
+    display: flex;
+}
+article h1{
+    color: red;
+    font-size: 30px;
+    margin-right: 100px;
+    padding: 30px;
+    margin-top: 100px;
+}
+article h5{
+    color: rgb(244, 243, 243);
+    font-size: 20px;
+    margin-right: 100px;
+    padding: 30px;
+}
+.h3{
+    margin-top: 250px;
+}
+.h2{
+    margin-top: 200px;
+}
+.h4{
+    margin-top: 150px;
+}
+.h5{
+    margin-top: 150px;
+}
+.foot{
+    margin-top: 55px;
+}
+.art{
+    margin-top: -600px;
+    margin-left: 70px;
+}
+.part{
+    font-size: 40px;
+}
+.its{
+    font-size: 60px;
+    color: red;
+    margin-top: -69px;
+}
+.asi{
+    margin-top: -550px;
+}
+.foo{
+    margin-top: -400px;
+    margin-left: 600px;
+    color: aqua;
+}
+.ind{
+    margin-top: -170px;
+    margin-left: 450px;
+}
+.h9{
+    color: aliceblue;
+    margin-top: -100px;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+.icons{
+    margin-left: 1300px;
+    margin-top: -20px;
+}
+.ficons{
+    margin-left: 530px;
+    margin-top: 40px;
+}.h9{
+    margin-top: 100px;
+}
+a{
+    color: aliceblue;
+    padding: 20px;
+    margin-top: 100px;
+}
+.a{
+    margin-left: 500px;
+}
+

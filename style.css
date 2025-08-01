@@ -1,0 +1,260 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    font-family: Arial, sans-serif;
+}
+.navbar{
+    backdrop-filter: blur(10px);
+    box-shadow: 0px 0px 2px;
+    height: 140px;
+    width: 100%;
+    position: fixed;
+}
+li{
+    display: inline;
+    color: rgb(227, 11, 11);
+    padding: 20px;
+    font-weight: 200;
+    cursor: grab;
+}
+ul{
+    margin-left: 650px;
+    margin-top: -190px;
+    cursor: grab;
+}
+.icons{
+    margin-left: 1300px;
+    margin-top: -20px;
+}
+.img1{
+    margin-left: 60px;
+    margin-top: -120px;
+}
+.img2{
+    margin-left: 1300px;
+    margin-top: -107px;
+}
+.img0{
+    background-image: url(images/power.jpg);
+    background-size: cover;
+}
+h1{
+    color: aliceblue;
+}
+.h1{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif; 
+    font-weight: 100;
+    color: rgb(255, 255, 255);
+    margin-top: -220px;
+    margin-left: 360px;
+    font-size: 60px;
+    text-shadow: 1px 1px 8px rgb(0, 68, 255),
+    1px 1px 8px ;
+}
+.apple1{
+    margin-left: 550px;
+    margin-top: 20px;
+}
+.play1{
+    margin-left: 30px;
+    margin-top: 10px;
+}
+.img{
+    margin-top: 100px;
+}
+.div{
+    margin-top: px;
+    background-image: url(images/qq.jpg);
+    height: 1800px;
+    width: 1520px;
+    background-size: cover;
+}
+article{
+    color: white;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.font{
+    margin-top: 100px;
+    color: red;
+}
+.font1{
+    font-size: 50px;
+}
+.font2{
+    margin-top: 30px;
+}
+.font3{
+    margin-top: 30px;
+}
+section{
+    display: flex;
+    background: linear-gradient(to bottom,#00000000,rgba(0, 0, 0, 0.999));;
+}
+.p1,.p2,.p3{
+    margin-top: 17px;
+    margin-left: 30px;
+}
+.blue{
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.red{
+    border: 1px solid red;
+    background-color: black;
+    height: 150px;
+    width: 500px;
+    margin-top: -250px;
+    margin-left: 8%;
+    position: absolute;
+}
+.red h3,h2{
+    padding: 5px 0px 0px 20px;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin-top: 20px;
+    font-weight: 700;
+}
+.red:hover{
+    border: 1px solid red;
+    background-color: red;
+    color: white;
+    cursor: pointer;
+}
+.red h3:hover{
+    color: white;
+    cursor: pointer;
+}
+.black{
+    background: linear-gradient(to bottom,#04000585,rgba(2, 2, 2, 0.999));
+    height: 1000px;
+    width: 1000px;
+    margin-top: 70px;
+    margin-left: 250px;
+}
+.late{
+    font-size: 60px;
+    color: red;
+    margin-left: 300px;
+}
+.check{
+    color: aliceblue;
+    margin-left: 200px;
+}
+.video{
+    height: 500px;
+    width: 800px;
+    margin-top: 60px;
+    margin-left: 100px;
+    border-color: aqua;
+}
+.check2{
+    color: rgb(255, 0, 0);
+    margin-left: 310px;
+    font-size: 30px;
+    margin-top: 30px;
+}
+.iframe{
+    padding: 10px;
+    margin-left: 5px;
+    margin-top: 40px;
+}
+.shock{
+    margin-top: 120px;
+}
+.sho{
+    margin-top: -900px;
+    margin-left: 500px;
+}
+.exp{
+    margin-top: -300px;
+    margin-left: 600px;
+}
+.start{
+    margin-left: 350px;
+    margin-top: 20px;
+}
+.apple2{
+    margin-left: 550px;
+    margin-top: 40px;
+}
+.bac{
+    margin-top: 50px;
+    height: 1500px;
+}
+.add{
+    margin-top: -1400px;
+    margin-left: 60px;
+}
+.late2{
+    font-size: 50px;
+    margin-left: 530px;
+    padding-bottom: 30px;
+}
+.news1,h3{
+    color: red;
+    
+}
+.flex{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+}
+li a {
+    color: red;
+    text-decoration: none;
+}
+.h:hover{
+    color: red;
+    cursor:grab;
+}
+.foot{
+    margin-top: 120px;
+}
+.ficons{
+    margin-left: 530px;
+    margin-top: 40px;
+}
+.art{
+    margin-top: -600px;
+    margin-left: 70px;
+}
+.part{
+    font-size: 40px;
+}
+.its{
+    font-size: 60px;
+    color: red;
+}
+.asi{
+    margin-top: -550px;
+    margin-left: 90px;
+}
+.foo{
+    margin-top: -400px;
+    margin-left: 600px;
+    color: aqua;
+}
+.ind{
+    margin-top: -170px;
+    margin-left: 450px;
+}
+.h9{
+    color: aliceblue;
+    margin-top: -160px;
+    margin-left: 300px;
+    margin-right: 300px;
+}
+a{
+    color: aliceblue;
+    padding: 20px;
+    margin-top: 100px;
+}
+.a{
+    margin-left: 500px;
+    ;
+}
+.h9{
+    margin-top: 100px;
+}
